@@ -10,6 +10,6 @@ target 'MockApp' do
   # Pods for MockApp
   pod 'Alamofire', '~> 5.9'
   pod 'SnapKit', '~> 5.7'
-  pod 'Kingfisher', '~> 7.0'
+  pod 'Kingfisher', '~> 8.0'
 
 end
