@@ -6,13 +6,22 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		7642EE118C2D19C4C26CE641 /* Pods_MockApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 04BE073CBB94E6B18EA18DE9 /* Pods_MockApp.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		04BE073CBB94E6B18EA18DE9 /* Pods_MockApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_MockApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		07B6BA2BA0A3401CF9FA87DB /* Pods-MockApp.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MockApp.release.xcconfig"; path = "Target Support Files/Pods-MockApp/Pods-MockApp.release.xcconfig"; sourceTree = "<group>"; };
+		2C7369BD29B8087F1352157D /* Pods-MockApp.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MockApp.debug.xcconfig"; path = "Target Support Files/Pods-MockApp/Pods-MockApp.debug.xcconfig"; sourceTree = "<group>"; };
 		9DBE92CA2F1FE96E007B5CA2 /* MockApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MockApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		9DBE92CC2F1FE96E007B5CA2 /* MockApp */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
 			path = MockApp;
 			sourceTree = "<group>";
 		};
@@ -23,17 +32,38 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7642EE118C2D19C4C26CE641 /* Pods_MockApp.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		14F8771DABCF1BC33314E2C1 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				2C7369BD29B8087F1352157D /* Pods-MockApp.debug.xcconfig */,
+				07B6BA2BA0A3401CF9FA87DB /* Pods-MockApp.release.xcconfig */,
+			);
+			name = Pods;
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		948253C9B57260BD100A3E44 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				04BE073CBB94E6B18EA18DE9 /* Pods_MockApp.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		9DBE92C12F1FE96E007B5CA2 = {
 			isa = PBXGroup;
 			children = (
 				9DBE92CC2F1FE96E007B5CA2 /* MockApp */,
 				9DBE92CB2F1FE96E007B5CA2 /* Products */,
+				14F8771DABCF1BC33314E2C1 /* Pods */,
+				948253C9B57260BD100A3E44 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -52,9 +82,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 9DBE92D52F1FE96F007B5CA2 /* Build configuration list for PBXNativeTarget "MockApp" */;
 			buildPhases = (
+				B2B708DE456375589F2D2CFE /* [CP] Check Pods Manifest.lock */,
 				9DBE92C62F1FE96E007B5CA2 /* Sources */,
 				9DBE92C72F1FE96E007B5CA2 /* Frameworks */,
 				9DBE92C82F1FE96E007B5CA2 /* Resources */,
+				C9AAE0E21F9CA65D9C769020 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -64,8 +96,6 @@
 				9DBE92CC2F1FE96E007B5CA2 /* MockApp */,
 			);
 			name = MockApp;
-			packageProductDependencies = (
-			);
 			productName = MockApp;
 			productReference = 9DBE92CA2F1FE96E007B5CA2 /* MockApp.app */;
 			productType = "com.apple.product-type.application";
@@ -113,6 +143,48 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		B2B708DE456375589F2D2CFE /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-MockApp-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C9AAE0E21F9CA65D9C769020 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-MockApp/Pods-MockApp-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-MockApp/Pods-MockApp-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-MockApp/Pods-MockApp-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		9DBE92C62F1FE96E007B5CA2 /* Sources */ = {
@@ -246,6 +318,7 @@
 		};
 		9DBE92D62F1FE96F007B5CA2 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2C7369BD29B8087F1352157D /* Pods-MockApp.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -277,6 +350,7 @@
 		};
 		9DBE92D72F1FE96F007B5CA2 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 07B6BA2BA0A3401CF9FA87DB /* Pods-MockApp.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
