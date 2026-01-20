@@ -1,0 +1,12 @@
+{
+  "extends": ["config:recommended"],
+  "labels": ["dependencies"],
+  "prConcurrentLimit": 2,
+  "packageRules": [
+    {
+      "matchManagers": ["cocoapods"],
+      "groupName": "CocoaPods updates",
+      "separateMinorPatch": true
+    }
+  ]
+}
